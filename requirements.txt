@@ -1,0 +1,5 @@
+# 核心代码只依赖 Python 标准库。
+# 可选测试依赖：
+pytest>=8.0
+# Optional 4-bit QLoRA support:
+# bitsandbytes

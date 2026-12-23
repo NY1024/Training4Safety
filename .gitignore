@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local model/cache files
+.cache/
+hf_cache/
+*.gguf
+
+# Training and evaluation outputs. Keep only the directory placeholder.
+outputs/*
+!outputs/.gitkeep
+
+# Locally generated datasets (uncomment if you do not want to commit them)
+# data/raw_traces.jsonl
+# data/sft/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
