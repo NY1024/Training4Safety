@@ -12,13 +12,17 @@ venv/
 hf_cache/
 *.gguf
 
-# Training and evaluation outputs. Keep only the directory placeholder.
-outputs/*
-!outputs/.gitkeep
+# Generated training/evaluation outputs in any project
+**/outputs/*
+!**/outputs/.gitkeep
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth
 
-# Locally generated datasets (uncomment if you do not want to commit them)
-# data/raw_traces.jsonl
-# data/sft/
+# Locally generated datasets
+**/data/raw_traces.jsonl
+**/data/sft/
 
 # Secrets and local configuration
 .env
